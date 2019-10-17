@@ -1,6 +1,9 @@
 # Synopse
--Onderzoek naar frameworks
--Introduction to Javascript codecademy 
+* 
+***
+
+Onderzoek naar frameworks
+* Introduction to Javascript codecademy 
 
 # Onderzoek
 
