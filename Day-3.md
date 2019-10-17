@@ -21,6 +21,5 @@ Objecten + gekoppelde namen weer- geven op homepage.
 ### Valkuilen
 Zwaar beladen objecten; religieus, racistisch, oorlogsobjecten, politiek.
 
-/Users/timo/Desktop/Screen Shot 2019-10-17 at 17.03.56.png
 
 
