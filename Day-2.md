@@ -1,4 +1,3 @@
-Uitzoeken wat een framework is. Opfrissen van javascript basic knowledge
 # Synopse
 -Onderzoek naar frameworks
 -Introduction to Javascript codecademy 
