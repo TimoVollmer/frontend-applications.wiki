@@ -2,9 +2,7 @@
 1. Onderzoek naar frameworks
 2. Introduction to Javascript codecademy 
 
-# Onderzoek
-
-## Waarom Frameworks ?
+# Onderzoek; Waarom Frameworks ?
 
 ### Voorgeschreven code
 JS frameworks are collections of JavaScript code libraries that provide developers with pre-written JS code to use for routine programming features and tasks—literally a framework to build websites or web applications around. ( https://skillcrush.com/2018/07/23/what-is-a-javascript-framework/ ) 
