@@ -3,7 +3,7 @@
 2. Introduction to Javascript codecademy 
 3. Werking web app voorschrijven
 
-# Concept web app
+# 1. Concept web app
 
 ### Doelgroep
 Studenten MBO/HBO/Universiteit
@@ -22,4 +22,7 @@ Objecten + gekoppelde namen weer- geven op homepage.
 Zwaar beladen objecten; religieus, racistisch, oorlogsobjecten, politiek.
 
 
+# 2. Introduction to Javascript codecademy 
+Functions, arrow functions, const, let.
 
+# 3. Werking web app voorschrijven
