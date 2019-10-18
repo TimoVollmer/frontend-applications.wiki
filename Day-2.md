@@ -1,6 +1,6 @@
 # Synopse
-1. Onderzoek naar frameworks
-2. Introduction to Javascript codecademy 
+* Onderzoek naar frameworks
+* Introduction to Javascript codecademy 
 
 # Onderzoek; Waarom Frameworks ?
 
@@ -13,3 +13,8 @@ When you make an update to that content, instead of rendering the entire element
 
 ### Werkt met Modules
 Losse stukken code die aangeroepen worden. Iets aanpassen breekt niet de hele code. 
+
+
+
+# Introduction to Javascript codecademy
+Javascript basic uitleg.
