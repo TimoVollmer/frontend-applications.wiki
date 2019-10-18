@@ -1,7 +1,7 @@
 # Synopse
-1. Concept bedenken en uitwerken
-2. Introduction to Javascript codecademy 
-3. Werking web app voorschrijven
+**1. Concept bedenken en uitwerken**
+**2. Introduction to Javascript codecademy **
+**3. Werking web app voorschrijven**
 
 # 1. Concept web app
 
@@ -23,6 +23,8 @@ Zwaar beladen objecten; religieus, racistisch, oorlogsobjecten, politiek.
 
 
 # 2. Introduction to Javascript codecademy 
-Functions, arrow functions, const, let.
+* Functions
+* Arrow functions
+* Const & let
 
 # 3. Werking web app voorschrijven
