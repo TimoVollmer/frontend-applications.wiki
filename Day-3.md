@@ -1,9 +1,9 @@
 # Synopse
-* 1. Concept bedenken en uitwerken
-* 2. Introduction to Javascript codecademy 
-* 3. Werking web app voorschrijven
+* Concept bedenken en uitwerken
+* Introduction to Javascript codecademy 
+* Werking web app voorschrijven
 
-# 1. Concept web app
+# Concept web app
 
 ### Doelgroep
 Studenten MBO/HBO/Universiteit
@@ -22,7 +22,7 @@ Objecten + gekoppelde namen weer- geven op homepage.
 Zwaar beladen objecten; religieus, racistisch, oorlogsobjecten, politiek.
 
 
-# 2. Introduction to Javascript codecademy 
+# Introduction to Javascript codecademy 
 * Functions
 * Arrow functions
 * Const & let
