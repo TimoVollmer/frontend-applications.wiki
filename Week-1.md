@@ -1,4 +1,4 @@
-## Synopse
+## Dag 2: Synopse
 * Onderzoek naar frameworks
 * Introduction to Javascript codecademy 
 
