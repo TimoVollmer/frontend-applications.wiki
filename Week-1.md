@@ -14,9 +14,6 @@ When you make an update to that content, instead of rendering the entire element
 #### Werkt met Modules
 Losse stukken code die aangeroepen worden. Iets aanpassen breekt niet de hele code. 
 
-### Proces
-
-
 ## Dag 3
 * Concept bedenken en uitwerken
 * Introduction to Javascript codecademy 
