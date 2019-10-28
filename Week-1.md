@@ -43,3 +43,15 @@ Zwaar beladen objecten; religieus, racistisch, oorlogsobjecten, politiek.
 * Arrow functions
 * Const & let
 
+## Dag 4
+* Introduction to Javascript codecademy 
+* Setup React app
+
+### Introduction to Javascript codecademy 
+* Arrays
+* Scoping
+* Update Elements
+* .length/ .push / .split
+
+### Setup React app
+Instellen/installeren van de React app.
