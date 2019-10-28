@@ -46,7 +46,3 @@ Zwaar beladen objecten; religieus, racistisch, oorlogsobjecten, politiek.
 * Arrow functions
 * Const & let
 
-### 3. Werking web app voorschrijven
-
-### Introduction to Javascript codecademy
-Javascript basic uitleg.
