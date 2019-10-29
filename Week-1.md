@@ -1,5 +1,5 @@
 ## Dag 2
-Vandaag zijn er veel termen voorbij gekomen waar van ik geen weet heb. Het eerste gedeelte was te begrijpen maar naarmate de dag werd het voor mij lastiger te volgen. Vandaar dat mijn onderzoek gericht is op de basics.
+Vandaag zijn er veel termen voorbij gekomen waar van ik geen weet heb. Het eerste gedeelte was te begrijpen maar naarmate de dag, werd het voor mij lastiger te volgen. Vandaar dat mijn onderzoek gericht is op de basics.
 
 ### Onderzoek; Waarom Frameworks ?
 
