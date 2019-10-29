@@ -1,6 +1,7 @@
 ## Dag 2
 * Onderzoek naar frameworks
 * Introduction to Javascript codecademy 
+Vandaag zijn er veel termen voorbij gekomen waar van ik geen weet heb. Het eerste gedeelte was te begrijpen maar naarmate de dag werd het voor mij lastiger te volgen. Vandaar dat mijn onderzoek gericht is op de basics.
 
 ### Onderzoek; Waarom Frameworks ?
 
@@ -52,10 +53,9 @@ Zwaar beladen objecten; religieus, racistisch, oorlogsobjecten, politiek.
 * Update Elements
 * .length/ .push / .split
 
-Het leren van de basic javascript gaat goed echter gaat dit te langzaam. Als ik kijk naar wat er uiteindelijk moet worden opgeleverd is het verschil zeer groot. De focus wordt nu weerlegt naar het opzetten van React en het werken hiermee. 
+Het leren van de basic javascript gaat goed echter te langzaam. Als ik kijk naar wat er uiteindelijk moet worden opgeleverd is het verschil zeer groot. De focus wordt nu weerlegt naar het opzetten van React en het werken hiermee. 
 
 ### Setup React app
 Instellen/installeren van de React app.
 
 Ondanks de in eerste instantie onbegrip over React en de werking hiervan, ging het installeren ervan zeer voorspoedig. Ik heb hiervoor gebruik gemaakt van de volgende tutorial: https://www.youtube.com/watch?v=1MCW8pjYL3o&list=PLwscDIRkIGjmu4R6GgAe-XHtFwS7q5xEH&index=40&t=245s 
-
