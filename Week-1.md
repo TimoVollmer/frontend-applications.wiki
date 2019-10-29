@@ -17,7 +17,6 @@ Losse stukken code die aangeroepen worden. Iets aanpassen breekt niet de hele co
 ## Dag 3
 * Concept bedenken en uitwerken
 * Introduction to Javascript codecademy 
-* Werking web app voorschrijven
 
 ### Concept web app
 
