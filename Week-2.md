@@ -176,5 +176,62 @@ Form component wordt gebruikt op de 'homepage' vandaar de '/'
 
 ## Dag 7 Woensdag
 * Data overbrengen/ opslaan in state
-* Rerout via button gefixed
-* Styling (zie notes)
+* Rout via button gefixed
+* Styling web app
+
+## Data overbrengen / opslaan in state
+De bedoeling van de app is dat een persoon zijn gegevens kan invullen, dat deze worden gebruikt voor de search, dat deze gegevens worden opgeslagen en weer worden weergeven. 
+
+## Rout via button gefixed
+Het lukte telkens niet om de route via de onclick te fixen; dit bleek niet te lukken omdat er al een functie in de weg zat bij deze button. 
+
+Door een Link tag te plaatsen om de button heen met hierin to="/Object" lukte het wel. 
+
+Echter bleek dit niet de juiste methode te zijn. Dorus die er was om mensen voor React te helpen kwam met een voor mij ingewikkelde echter juiste code waarbij zowel de ingevoerde data wordt mee genomen als het Routing gebeurt op de ene Onclick button: 
+
+```
+export default class Form extends React.Component {
+  state = {
+    firstName: "",
+    lastName: "",
+    email: "",
+    redirect:false
+  };
+
+  onSubmit = (e) => {
+    this.setState({redirect:true})
+    this.props.verwerk(this.state);
+  }
+  render() {
+    if(this.state.redirect===true){
+        return <Redirect push to="/Object" />
+    } 
+    else{
+
+    return (
+      <div className="Form">
+       <form>
+        <ul>
+           <li>
+            <button onClick={e => this.onSubmit(e)}>Find my object</button>
+           </li>
+         </ul>
+       </form>
+      </div>
+```
+Hij had deze code gevonden via de volgende [Link](https://stackoverflow.com/questions/29244731/react-router-how-to-manually-invoke-link)
+
+## Styling web app
+Een onderwerp waarvan ik dacht dat het mij makkelijker zou afgaan dan de rest. Dit bleek niet het geval; React heeft weer zijn eigen manieren om de Styling te doen. Zo kun je bijvoorbeeld niet zomaar een lokale img inladen maar moet je daarvoor de volgende code toepassen: 
+
+```
+ <img src={require('./Components/Images/07.jpg')}/>
+```
+
+Als je een background wilt laten veranderen op het in laden van een nieuwe component gaat dit alsvolgt:
+```
+ render() {
+      document.body.style.backgroundColor = "black";
+```
+
+Na veel proberen en falen met als voorbeeld voor elke component een eigen style sheet inladen. Heb ik er voor gekozen om 1 style sheet te hebben waarbij ik Div's aanroep als ik iets specifieks wil veranderen.
