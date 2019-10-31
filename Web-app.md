@@ -11,6 +11,8 @@
 
 ### Concept web app
 
+![Concept Web App](https://user-images.githubusercontent.com/14195114/67990180-69341d00-fc35-11e9-8d39-9399b8ce4363.png)
+
 #### Doelgroep
 Studenten MBO/HBO/Universiteit: Tijdens de openings presentatie kwam er naar voren dat er een tekort is aan bezoekers uit de demografie student. Na ondervraging van medestudenten en leeftijdsgenoten ben ik tot de conclusie gekomen dat er een miss match is in wat de musea tentoonstellen: (Afrika museum, Tropen museum, Museum Volkenkunde en Wereld museum) en wat de 'student' als concept heeft van wat daar wordt tentoongesteld. Met mijn app wil ik deze miss match opheffen en de gebruiker (student) een connectie laten maken met objecten en daarmee de musea. 
 
