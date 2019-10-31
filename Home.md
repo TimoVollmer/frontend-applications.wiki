@@ -1,5 +1,23 @@
 Welcome to the frontend-applications wiki!
-Uitleg over de app concept - doelgroep.
+
+### Concept web app
+
+#### Doelgroep
+Studenten MBO/HBO/Universiteit: Na de openings presentatie van Cindy kwam naar voren dat er een tekort is aan bezoekers van de categorie student. Na ondervraging van medestudenten en leeftijdsgenoten ben ik tot de conclusie gekomen dat er een miss match is in wat de musea tentoonstellen: (Afrika museum etc.) en wat de 'student' als concept heeft van wat er wordt tentoongesteld. Met mijn app wil ik deze miss match opheffen en de gebruiker (student) een connectie laten maken met objecten en daarmee het museum. 
+
+#### Doel applicatie
+Gebruiker kennis laten maken met objecten en daarmee culturen waar ze in eerste instantie juist geen inter- esse in hebben. 
+
+Connectie creeëren tussen gebruiker en objecten.
+
+#### Methode
+De gebruiker gegevens laten invullen en aan de hand van de ingevoerde data de gebruiker koppelen aan een object.
+Na het vinden van het object kan de gebruiker zich hieraan koppelen; geen andere gebruiker kan nu dat object zijn.
+De gebruiker krijgt informatie over het object en kan dit delen.
+(Gebruiker descriptie laten schrijven.)
+
+#### Valkuilen
+Zwaar beladen objecten; religieus, racistisch, oorlogsobjecten, politiek.
 
 [Week 1](https://github.com/TimoVollmer/frontend-applications/wiki/Week-1)
 (Samen vatting van week 1 schrijven)
