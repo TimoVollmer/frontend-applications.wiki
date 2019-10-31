@@ -5,7 +5,9 @@
 * Implementatie van React (installeren)
 
 [Week 2](https://github.com/TimoVollmer/frontend-applications/wiki/Week-2)
-* 
+* Formulier maken met gebruik van React
+* Routing toepassen in de app
+* Styling looks and feel van web app
 
 ### Concept web app
 
