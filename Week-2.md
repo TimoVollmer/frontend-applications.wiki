@@ -18,7 +18,8 @@ Het ophalen van de waardes uit de Array en deze op een juiste manier te presente
 * Routing 
 
 #### SPARQL query uitgezocht 
-Het is mij nu gelukt om de juiste SPARQL query op te zetten waarbij het uit 5000 objecten een random object weer geeft, het randomise van object gebeurt met de volgende code: '''  fetch(url + "?query=" + encodeURIComponent(query) + "&format=json")
+Het is mij nu gelukt om de juiste SPARQL query op te zetten waarbij het uit 5000 objecten een random object weer geeft, het randomise van object gebeurt met de volgende code: 
+''' fetch(url + "?query=" + encodeURIComponent(query) + "&format=json")
           .then(res => res.json())
           .then(json => {
             let results = json.results.bindings;
@@ -26,7 +27,7 @@ Het is mij nu gelukt om de juiste SPARQL query op te zetten waarbij het uit 5000
             for(let i = 0; i < 10; i++){
               var item = results[Math.floor(Math.random() * results.length)];
               itemArray.push(item);
-            }'''
+            }
 
 De SPARQL query die ik nu gebruik ziet er als volgt uit: 
 ''' const query = `
@@ -44,7 +45,7 @@ De SPARQL query die ik nu gebruik ziet er als volgt uit:
      ?cho dc:description ?tekst.
       
     } LIMIT 5000  
-    `'''
+    `
 
 
 ## Dag 7 Woensdag
