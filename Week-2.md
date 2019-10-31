@@ -1,4 +1,4 @@
-## Dag 5
+## Dag 5 Maandag
 * Formulier maken met react app
 * Ophalen van json string via de react app
 
@@ -10,3 +10,16 @@ Is het gelukt om een formulier te maken waarbij de waardes direct en na 'submit'
 Doormiddel van voorschreven code (te vinden op het slack: tech-track kanaal) heb ik door een paar aanpassingen te maken een connectie kunnen maken met de data base en deze ook weer te geven (als json) in de react app. 
 
 Het ophalen van de waardes uit de Array en deze op een juiste manier te presenteren in de web app is nog niet gelukt. 
+
+## Dag 6 Dinsdag
+* SPARQL uitgezocht
+* Hoe React omgaat met data
+* Routing 
+
+
+## Dag 7 Woensdag
+* Data overbrengen/ opslaan in state
+* Rerout via button gefixed
+* Styling (zie notes)
+
+
