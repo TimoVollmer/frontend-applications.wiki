@@ -235,3 +235,87 @@ Als je een background wilt laten veranderen op het in laden van een nieuwe compo
 ```
 
 Na veel proberen en falen met als voorbeeld voor elke component een eigen style sheet inladen. Heb ik er voor gekozen om 1 style sheet te hebben waarbij ik Div's aanroep als ik iets specifieks wil veranderen.
+
+## Dag 6 Donderdag
+* .gitignore gifixed
+* Uitzoeken hoe een state over te brengen van 1 component naar ander
+* Styling verder aangepast (buttons en form)
+* Readme gemaakt
+
+
+## .gitignore gifixed
+In het begin van het project snapte ik niets van GitHub; de werking, waarom het handig was en dus ook niet hoe ik een .gitignore aanmaak. (Stond ook als een van de issues aangemaakt door Giovanni.) Nu wordt het mij steeds meer duidelijk hoe de werking er van is en is het dus gelukt om een werkende .gitignore te maken. 
+
+Het probleem was dat ik al de files had ge-pushed naar Github waardoor ik eerst alles eraf heb moeten hallen. 
+Dit heb ik gedaan met de volgende code omschreven op [Stackoverflow](https://stackoverflow.com/questions/19663093/apply-gitignore-on-an-existing-repository-already-tracking-large-number-of-file)
+```
+git rm -r --cached .
+```
+Removes everything from the index, then just run:
+```
+git add .
+```
+Commit it
+```
+git commit -m ".gitignore is now working"
+```
+
+Hiervoor had ik al mijn .gitnore ingevuld:
+```
+node_modules/react/.DS_Store
+node_modules
+package-lock.json
+index.js
+
+# dependencies
+/.pnp
+.pnp.js
+
+# misc
+.DS_Store
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+```
+
+## Uitzoeken hoe een state over te brengen van 1 component naar ander
+Gedurende deze dag ben ik lange tijd bezig geweest met het uitzoeken hoe ik de ingevulde data vanuit component Form kan overbrengen naar component Object. Deze data bestaat uit een array met daarin onder andere de voornaam en achternaam van de gebruiker. Het is eerder wel gelukt deze data over te brengen naar App.js. Die uitkomt in de volgende functie en het juiste weergeeft in de console.log:
+Code uit component Form
+```
+state = {
+    firstName: "",
+    lastName: "",
+    email: "",
+    redirect:false
+  };
+
+  // Veranderd de state van redirect van in eerste instantie false naar true; waardoor de Route werkt
+  onSubmit = (e) => {
+    this.setState({redirect:true})
+    this.props.verwerk(this.state); // Plaatst de waarde van this.state in verwerk; een functie in App.jss te vinden
+  }
+```
+Waarna in App.js
+```
+ verwerk = (data)=>{
+      console.log(data)
+  }
+          <Router>
+                <Route exact path="/" component={()=> <Form verwerk={this.verwerk} />} />
+          </Router>
+```
+Op deze manier werkt het dus. Alleen is deze data niet op te halen wanneer component Object is geladen. 
+Na meerdere personen hierover gevraagd te hebben heb ik het tot mijn frustratie links laten liggen omdat het te veel tijd in nam.
+
+## Styling verder aangepast (buttons en form)
+Kleine aanpassingen aan de stijl van de app. Zoals het juist positioneren van content en kleur gebruik/vorm van de buttons.
+
+## Readme gemaakt
+Aan het eind van de dag ben ik begonnen met het maken van de Readme file. Omdat ik dit nog niet eerder heb gedaan heb ik hiervoor gekeken naar uitingen van klasgenoten en het volgende [Template](https://gist.github.com/PurpleBooth/109311bb0361f32d87a2). Wat ik heb geleerd is hoe je deze opzet maakt met links naar de betreffende onderwerpen. Ook hoe je een image upload en gebruikt in de content; uploaden via issue en dan het volgende in de tekst: 
+
+```
+![Object page](https://user-images.githubusercontent.com/14195114/67972637-5eff2800-fc0f-11e9-9802-104d22060551.png
+```
+
+
