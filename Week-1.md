@@ -56,7 +56,7 @@ Het leren van de basic javascript gaat goed echter te langzaam. Als ik kijk naar
 ### Setup React app
 Instellen/installeren van de React app.
 
-Ondanks de in eerste instantie onbegrip over React en de werking hiervan, ging het installeren ervan zeer voorspoedig. Ik heb hiervoor gebruik gemaakt van de volgende tutorial: https://www.youtube.com/watch?v=1MCW8pjYL3o&list=PLwscDIRkIGjmu4R6GgAe-XHtFwS7q5xEH&index=40&t=245s 
+Ondanks de in eerste instantie onbegrip over React en de werking hiervan, ging het installeren ervan zeer voorspoedig. Ik heb hiervoor gebruik gemaakt van de volgende [Tutorial](https://www.youtube.com/watch?v=1MCW8pjYL3o&list=PLwscDIRkIGjmu4R6GgAe-XHtFwS7q5xEH&index=40&t=245s )
 
 ## Dag 5 Vrijdag
 * Opzetten React app met form
@@ -64,8 +64,8 @@ Ondanks de in eerste instantie onbegrip over React en de werking hiervan, ging h
 * Tutorial React (hurdle them library)
 
 ## Opzetten React app met form
-Voor een beter begrip te krijgen van de werking van React en om alvast een goede stap te zetten naar het eindproduct, heb ik gebruik gemaakt van de volgende tutorial:
-https://www.youtube.com/watch?v=qH4pJISKeoI&list=PLwscDIRkIGjmu4R6GgAe-XHtFwS7q5xEH&index=38&t=0s
+Voor een beter begrip te krijgen van de werking van React en om alvast een goede stap te zetten naar het eindproduct, heb ik gebruik gemaakt van de volgende [Tutorial](https://www.youtube.com/watch?v=qH4pJISKeoI&list=PLwscDIRkIGjmu4R6GgAe-XHtFwS7q5xEH&index=38&t=0s)
+
 
 Hierin wordt laten zien hoe je met gebruik van React een simpel formulier kan opzetten. Door dit stap voor stap te volgen is het gelukt om in mijn App een formulier te krijgen waarbij de naam zowel als de achternaam ingevoerd kan worden. De volgende stap is om deze data 'op te slaan' en te gebruiken op de volgende pagina. 
 
