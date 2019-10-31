@@ -1,4 +1,4 @@
-## Dag 2
+## Dag 2 Dinsdag
 Vandaag zijn er veel termen voorbij gekomen waar van ik geen weet heb. Het eerste gedeelte was te begrijpen maar naarmate de dag, werd het voor mij lastiger te volgen. Vandaar dat mijn onderzoek gericht is op de basics.
 
 ### Onderzoek; Waarom Frameworks ?
@@ -13,7 +13,7 @@ When you make an update to that content, instead of rendering the entire element
 #### Werkt met Modules
 Losse stukken code die aangeroepen worden. Iets aanpassen breekt niet de hele code. 
 
-## Dag 3
+## Dag 3 Woensdag
 * Concept bedenken en uitwerken
 * Introduction to Javascript codecademy 
 
@@ -41,7 +41,7 @@ Zwaar beladen objecten; religieus, racistisch, oorlogsobjecten, politiek.
 * Arrow functions
 * Const & let
 
-## Dag 4
+## Dag 4 Donderdag
 * Introduction to Javascript codecademy 
 * Setup React app
 
