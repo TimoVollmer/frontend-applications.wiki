@@ -19,7 +19,7 @@ Losse stukken code die aangeroepen worden. Iets aanpassen breekt niet de hele co
 
 ### Concept web app
 
-![Concept img](https://github.com/TimoVollmer/frontend-applications/files/3795999/findYourObject.pdf)
+![Concept img](https://user-images.githubusercontent.com/14195114/67990072-10fd1b00-fc35-11e9-95f6-d5646a1d6426.png)
 #### Doelgroep
 Studenten MBO/HBO/Universiteit
 
