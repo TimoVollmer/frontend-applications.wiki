@@ -45,7 +45,7 @@ De SPARQL query die ik nu gebruik ziet er als volgt uit:
      ?cho dc:description ?tekst.
       
     } LIMIT 5000  
-    ```
+```
 
 
 ## Dag 7 Woensdag
