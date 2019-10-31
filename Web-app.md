@@ -1,4 +1,4 @@
-Welcome to the frontend-applications wiki!
+
 
 ### Concept web app
 
