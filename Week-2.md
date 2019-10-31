@@ -3,11 +3,48 @@
 * Ophalen van json string via de react app
 
 ### Formulier React app
-Via een youtube tutorial: https://www.youtube.com/watch?v=Atbc4zwzSCE
+Via een youtube [Tutorial](https://www.youtube.com/watch?v=Atbc4zwzSCE)
 Is het gelukt om een formulier te maken waarbij de waardes direct en na 'submit' worden opgeslagen. Deze waardes zullen de input worden voor de search in de data base. 
 
 #### SPARQL in React app
 Doormiddel van voorschreven code (te vinden op het slack: tech-track kanaal) heb ik door een paar aanpassingen te maken een connectie kunnen maken met de data base en deze ook weer te geven (als json) in de react app. 
+
+```
+const el = document.querySelector('p')
+const url ="https://api.data.netwerkdigitaalerfgoed.nl/datasets/ivo/NMVW/services/NMVW-31/sparql"
+//Note that the query is wrapped in es6 template strings to allow for easy copy pasting
+const query = `
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX dc: <http://purl.org/dc/elements/1.1/>
+PREFIX dct: <http://purl.org/dc/terms/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX edm: <http://www.europeana.eu/schemas/edm/>
+PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+
+SELECT ?datum ?imgUrl ?titel WHERE {
+ ?cho dct:created ?datum.
+ ?cho dc:title ?titel.
+ ?cho edm:isShownBy ?imgUrl .
+  
+} LIMIT 10
+`
+runQuery(url, query)
+
+function runQuery(url, query){
+  //Test if the endpoint is up and print result to page 
+  // (you can improve this script by making the next part of this function wait for a succesful result)
+  fetch(url)
+    .then(res => el.innerText = "Status of API: " + res.status)
+	// Call the url with the query attached, output data
+	fetch(url+"?query="+ encodeURIComponent(query) +"&format=json")
+	.then(res => res.json())
+	.then(json => {
+	console.log(json)
+	console.table(json.results.bindings);
+	el.textContent = JSON.stringify(json.results)
+	})
+}
+```
 
 Het ophalen van de waardes uit de Array en deze op een juiste manier te presenteren in de web app is nog niet gelukt. 
 
@@ -18,7 +55,7 @@ Het ophalen van de waardes uit de Array en deze op een juiste manier te presente
 * Routing 
 
 #### SPARQL query uitgezocht 
-Het is mij nu gelukt om de juiste SPARQL query op te zetten waarbij het uit 5000 objecten een random object weer geeft, het randomise van object gebeurt met de volgende code: 
+Het is mij nu gelukt om de juiste SPARQL query op te zetten waarbij het uit 5000 objecten een random object weer geeft, het randomise van object gebeurt met de volgende code (deze code heb ik overgenomen van Kyle aan de hand van uitleg van zijn kant en de volgende [Link](https://github.com/kylebot0/frontend-applications/blob/master/client/src/app.js): 
 ``` fetch(url + "?query=" + encodeURIComponent(query) + "&format=json")
           .then(res => res.json())
           .then(json => {
@@ -46,6 +83,9 @@ De SPARQL query die ik nu gebruik ziet er als volgt uit:
       
     } LIMIT 5000  
 ```
+
+## Content ophalen uit SPARQL en weergeven in de pagina
+Door op Slack te kijken en te zien hoe een ander dit had gemaakt is het gelukt om de opgehaalde data weer te geven op de pagina; 
 
 
 ## Dag 7 Woensdag
