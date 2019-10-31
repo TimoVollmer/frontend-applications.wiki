@@ -51,7 +51,7 @@ Het ophalen van de waardes uit de Array en deze op een juiste manier te presente
 ## Dag 6 Dinsdag
 * SPARQL query uitgezocht
 * Content ophalen uit SPARQL en weergeven in de pagina
-* Hoe React omgaat met data
+* Hoe React echt werkt
 * Routing 
 
 #### SPARQL query uitgezocht 
@@ -156,6 +156,23 @@ class Object extends Component {
 ```
 
 De values worden nu opgeslagen in een state, dit moet echter probs zijn. 
+
+## Hoe React echt werkt
+Door met Tomas te praten, uit te tekenen en vragen te stellen aan Sjoerd (Voorhoede) heb ik een beter begrip gekregen van de werking van een framework en in dit geval ook React. Het lijkt echter wel elke keer net buiten mijn reach van full understanding te zitten. Op het moment dat ik een ding snap komen er weer 20 nieuwe bij die waar ik geen understanding van heb. 
+
+De globale werking is mij nu wel duidelijk; Components.
+
+## Routing 
+Het is gelukt om een Route te installeren en een path op te zetten:
+```
+import { Route, Link, BrowserRouter as Router } from "react-router-dom";
+
+       <Router>
+            <Route exact path="/" component={ Form } />
+            <Route path="/Object" component={ Object } />
+       </Router>
+```
+Form component wordt gebruikt op de 'homepage' vandaar de '/'
 
 ## Dag 7 Woensdag
 * Data overbrengen/ opslaan in state
