@@ -57,3 +57,8 @@ Het leren van de basic javascript gaat goed echter te langzaam. Als ik kijk naar
 Instellen/installeren van de React app.
 
 Ondanks de in eerste instantie onbegrip over React en de werking hiervan, ging het installeren ervan zeer voorspoedig. Ik heb hiervoor gebruik gemaakt van de volgende tutorial: https://www.youtube.com/watch?v=1MCW8pjYL3o&list=PLwscDIRkIGjmu4R6GgAe-XHtFwS7q5xEH&index=40&t=245s 
+
+## Dag 5 Vrijdag
+* Opzetten React app met invoer veld
+* Sparql juiste ding vinden 
+* Tutorial React (hurdle them library)
