@@ -90,4 +90,4 @@ SELECT ?cho ?type ?title ?placeName ?description ?imageLink WHERE {
        dc:description ?description ;
          edm:isShownBy ?imageLink
 }
-GROUP BY ?place ?placeName```
+GROUP BY ?place ?placeName
