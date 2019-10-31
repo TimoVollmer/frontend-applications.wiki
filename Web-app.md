@@ -16,6 +16,12 @@ Na het vinden van het object kan de gebruiker zich hieraan koppelen; geen andere
 De gebruiker krijgt informatie over het object en kan dit delen.
 (Gebruiker descriptie laten schrijven.)
 
+#### Features
+* Naam + achternaam invoeren
+* Object zoeken en matchen
+* Claiming object - via Email invoer
+* Sharing object
+
 #### Valkuilen
 Zwaar beladen objecten; religieus, racistisch, oorlogsobjecten, politiek.
 
