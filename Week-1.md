@@ -59,6 +59,34 @@ Instellen/installeren van de React app.
 Ondanks de in eerste instantie onbegrip over React en de werking hiervan, ging het installeren ervan zeer voorspoedig. Ik heb hiervoor gebruik gemaakt van de volgende tutorial: https://www.youtube.com/watch?v=1MCW8pjYL3o&list=PLwscDIRkIGjmu4R6GgAe-XHtFwS7q5xEH&index=40&t=245s 
 
 ## Dag 5 Vrijdag
-* Opzetten React app met invoer veld
-* Sparql juiste ding vinden 
+* Opzetten React app met form
+* SPARQL juiste search bepalen
 * Tutorial React (hurdle them library)
+
+## Opzetten React app met form
+Voor een beter begrip te krijgen van de werking van React en om alvast een goede stap te zetten naar het eindproduct, heb ik gebruik gemaakt van de volgende tutorial:
+https://www.youtube.com/watch?v=qH4pJISKeoI&list=PLwscDIRkIGjmu4R6GgAe-XHtFwS7q5xEH&index=38&t=0s
+
+Hierin wordt laten zien hoe je met gebruik van React een simpel formulier kan opzetten. Door dit stap voor stap te volgen is het gelukt om in mijn App een formulier te krijgen waarbij de naam zowel als de achternaam ingevoerd kan worden. De volgende stap is om deze data 'op te slaan' en te gebruiken op de volgende pagina. 
+
+## SPARQL juiste search bepalen
+Omdat ik alleen wil zoeken in objecten is het nog lastig te bepalen hoe ik dit eruit kan krijgen. Ik heb een stuk SPARQL overgenomen via slack overgenomen om hier mee te testen en te kijken of na het aanpassen hiervan ik de juiste objecten kan ophalen.: 
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX dc: <http://purl.org/dc/elements/1.1/>
+PREFIX dct: <http://purl.org/dc/terms/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX edm: <http://www.europeana.eu/schemas/edm/>
+PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+PREFIX hdlh: <https://hdl.handle.net/20.500.11840/termmaster>
+# http://hdl.handle.net/20.500.11840/termmaster15202 - voorouderbeelden
+SELECT ?cho ?type ?title ?placeName ?description ?imageLink WHERE {
+      <https://hdl.handle.net/20.500.11840/termmaster7745> skos:narrower* ?place .
+      ?place skos:prefLabel ?placeName .
+ VALUES ?type { "Voorouderbeelden" "Voorouderbeeld" "voorouderbeelden" "voorouderbeeld" }
+     ?cho dct:spatial ?place ;
+       dc:type ?type ;
+       dc:title ?title ;
+       dc:description ?description ;
+         edm:isShownBy ?imageLink
+}
+GROUP BY ?place ?placeName
