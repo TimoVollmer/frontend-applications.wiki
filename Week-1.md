@@ -72,7 +72,7 @@ Hierin wordt laten zien hoe je met gebruik van React een simpel formulier kan op
 ## SPARQL juiste search bepalen
 Omdat ik alleen wil zoeken in objecten is het nog lastig te bepalen hoe ik dit eruit kan krijgen. Ik heb een stuk SPARQL overgenomen via slack overgenomen om hier mee te testen en te kijken of na het aanpassen hiervan ik de juiste objecten kan ophalen.: 
 
-`PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+```PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 PREFIX dc: <http://purl.org/dc/elements/1.1/>
 PREFIX dct: <http://purl.org/dc/terms/>
 PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
@@ -90,4 +90,4 @@ SELECT ?cho ?type ?title ?placeName ?description ?imageLink WHERE {
        dc:description ?description ;
          edm:isShownBy ?imageLink
 }
-GROUP BY ?place ?placeName`
+GROUP BY ?place ?placeName```
