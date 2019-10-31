@@ -30,7 +30,7 @@ Het is mij nu gelukt om de juiste SPARQL query op te zetten waarbij het uit 5000
             }
 ```
 De SPARQL query die ik nu gebruik ziet er als volgt uit: 
-``` const query = `
+``` const query = 
     PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
     PREFIX dc: <http://purl.org/dc/elements/1.1/>
     PREFIX dct: <http://purl.org/dc/terms/>
@@ -45,7 +45,7 @@ De SPARQL query die ik nu gebruik ziet er als volgt uit:
      ?cho dc:description ?tekst.
       
     } LIMIT 5000  
-    ````
+    ```
 
 
 ## Dag 7 Woensdag
