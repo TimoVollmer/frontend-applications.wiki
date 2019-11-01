@@ -1,5 +1,5 @@
-* Wie zit er achter react (ethisch) 
 * Onderzoek naar react en frameworks
+* Wie zit er achter react (ethisch) 
 * Hoe react echt werkt
 * Routing with react
 * Use of states 
