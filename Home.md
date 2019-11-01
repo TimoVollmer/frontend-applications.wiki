@@ -1,5 +1,8 @@
 # Find my object - React web application
 
+[Mijn ervaring met React](https://github.com/TimoVollmer/frontend-applications/wiki/Mijn-ervaring-met-React)
+Een onderzoek naar React en een beschrijving van mijn ervaring om er mee te werken
+
 [Week 1](https://github.com/TimoVollmer/frontend-applications/wiki/Week-1)
 * JavaScript basis kennis omhoog halen
 * Concept bedenken en uitwerken
