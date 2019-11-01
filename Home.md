@@ -1,3 +1,5 @@
+# Find my object - React web application
+
 [Week 1](https://github.com/TimoVollmer/frontend-applications/wiki/Week-1)
 * JavaScript basis kennis omhoog halen
 * Concept bedenken en uitwerken
