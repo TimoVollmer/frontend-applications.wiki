@@ -121,4 +121,7 @@ Rendering en logic liggen dichtbij elkaar in React. Elements zijn de kleinste bo
 * Is over het algemeen wat makkelijker te leren dan React.
 
 ## Wie zit er achter react
+Een simpele google search geeft het volgende aan:
+React is a JavaScript library for building user interfaces. It is maintained by **Facebook** and a **community of individual developers and companies**. React can be used as a base in the development of single-page or mobile applications, as it is optimal for fetching rapidly changing data that needs to be recorded. [Wikipedia](https://en.wikipedia.org/wiki/React_(web_framework))
 
+Naar mijn mening kun je het gebruik van een framework zien als het gebruik van het OV. Het maakt niet echt uit dat zij (bijvoorbeeld NS) dit doet om geld te verdienen. Het werkt niet fully goed; je moet vaak wachten. Maar je komt uiteindelijk waar je moet zijn. Natuurlijk is dit een zeer matige vergelijking; een bedrijf als NS heeft hele andere intenties dan een bedrijf als Facebook. Maar toch voelt het zo voor mij. Ik gebruik iets wat dan wel van hen uitkomt en ik sta zeker niet achter de motieven of Facebook ansig maar ik vind dat het gebruik van iets wat zij hebben gemaakt los staat van hun gedachten goed. If anything kun je eindelijk iets wat van hun is gebruiken voor iets 'goeds'.
