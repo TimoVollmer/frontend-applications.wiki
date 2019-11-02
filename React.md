@@ -15,8 +15,8 @@
 ## Inhoud
 - [Keuze framework](#Keuze-framework)
 - [Onderzoek React](#Onderzoek-React)
-  - [Groepsonderzoek](#Groepsonderzoek)
-
+  - [Groepsonderzoek](#Groepsonderzoek) 
+  - [Wie zit er achter react](#Wie-zit-er-achter-react)
 
 # Keuze framework
 Een belangrijk vereiste en methode voor het project van onze web app was het gebruik van een framework. Dit om het process te versnellen en om te leren het gebruik van frameworks te kunnen toepassen. Tijdens de opgave van onze keuze had ik nog geen goed besef van frameworks laat staan welke fijn is om mee te werken. Ik hoorde er twee langskomen vanuit de rest van de groep: React & Vue. Mijn keuze viel op React omdat Vue al vol zat.
@@ -121,5 +121,4 @@ Rendering en logic liggen dichtbij elkaar in React. Elements zijn de kleinste bo
 * Is over het algemeen wat makkelijker te leren dan React.
 
 ## Wie zit er achter react
-
 
