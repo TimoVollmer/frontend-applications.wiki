@@ -16,7 +16,9 @@
 - [Keuze framework](#Keuze-framework)
 - [Onderzoek React](#Onderzoek-React)
   - [Groepsonderzoek](#Groepsonderzoek) 
-  - [Wie zit er achter react](#Wie-zit-er-achter-react)
+  - [Wie zit er achter React](#Wie-zit-er-achter-React)
+  - [Hoe React echt werkt](#Hoe-React-echt-werkt)
+- [Working with React] (#Working-with-React) 
 
 # Keuze framework
 Een belangrijk vereiste en methode voor het project van onze web app was het gebruik van een framework. Dit om het process te versnellen en om te leren het gebruik van frameworks te kunnen toepassen. Tijdens de opgave van onze keuze had ik nog geen goed besef van frameworks laat staan welke fijn is om mee te werken. Ik hoorde er twee langskomen vanuit de rest van de groep: React & Vue. Mijn keuze viel op React omdat Vue al vol zat.
@@ -124,6 +126,49 @@ Rendering en logic liggen dichtbij elkaar in React. Elements zijn de kleinste bo
 Een simpele google search geeft het volgende aan:
 React is a JavaScript library for building user interfaces. It is maintained by **Facebook** and a **community of individual developers and companies**. React can be used as a base in the development of single-page or mobile applications, as it is optimal for fetching rapidly changing data that needs to be recorded. [Wikipedia](https://en.wikipedia.org/wiki/React_(web_framework))
 
-Naar mijn mening kun je het gebruik van een framework zien als het gebruik van het OV. Het maakt niet echt uit wat de motieven zijn van het bedrijf (bijvoorbeeld NS) dit doet om geld te verdienen. Het werkt niet fully goed; je moet vaak wachten. Maar je komt uiteindelijk waar je moet zijn. They got it you need it. Natuurlijk is dit een zeer matige vergelijking; een bedrijf als NS heeft hele andere intenties dan een bedrijf als Facebook. Maar toch voelt het zo voor mij. Ik gebruik iets wat dan wel van hen uitkomt en ik sta zeker niet achter de motieven of Facebook ansig maar ik vind dat het gebruik van iets wat zij hebben gemaakt los staat van hun gedachten goed. If anything kun je eindelijk iets terug nemen wat van hun is en gebruiken voor iets 'goeds'.
+### Ethische kwestie
+Naar mijn mening kun je het gebruik van een framework zien als het gebruik van het OV. Het maakt niet echt uit wat de motieven zijn van het bedrijf (bijvoorbeeld NS die het doet om geld te verdienen). Het werkt niet helemaal goed; je moet vaak wachten. Maar je komt uiteindelijk waar je moet zijn. They got it, you need it. Natuurlijk is dit een zeer matige vergelijking; een bedrijf als NS heeft hele andere intenties dan een bedrijf als Facebook. Maar toch voelt het zo voor mij. Ik gebruik iets wat dan wel van hen uitkomt en ik sta zeker niet achter de motieven of Facebook an sich. Echter vind ik dat het gebruik van iets wat zij hebben gemaakt los staat van hun gedachten goed. If anything kun je eindelijk iets terug nemen wat van hun is en gebruiken voor iets 'goeds'.
 
-Als er een framework zou zijn waarbij de motieven van de creators wel goed zijn en het gewoon een groep mensen is die het doet omdat ze het tof vinden en andere willen helpen zou ik uiteraard wel daar voor kiezen. Als ik hiervoor zou moeten betalen zou ik dit alsnog doen mits ze garanties kunnen geven als: goede support (documentatie & tutorials), dat ze updates blijven verschaffen.
+Als er een framework zou zijn waarbij de motieven van de creators wel goed zijn; een groep developers is die het doet omdat ze het tof vinden en andere willen helpen, zou ik daar uiteraard wel voor kiezen. Als ik hiervoor zou moeten betalen vind ik dat oké, mits ze garanties kunnen geven op het volgende: goede support (documentatie & tutorials), dat ze updates blijven verschaffen, er goed wordt nagedacht over de frontend side.
+
+## Hoe React echt werkt
+Door telkens in gesprek te gaan met mijn group members, uit te tekenen en vragen te stellen aan bijvoorbeeld Sjoerd (Voorhoede) heb ik steeds een beter begrip gekregen van de werking van een framework, en daarmee ook React. 
+
+### Uitleg React in eigen woorden
+
+### Uitleg over bepaalde gebruikte onderdelen van React
+De werking van states: 
+uitleg over states
+```
+code states
+```
+Hoe components worden ingeladen en gebruikt 
+uitleg components
+```
+Components
+```
+En Routing
+uitleg over routing
+```
+Werking route code
+```
+
+## Working with React
+Werken met React begon voor mij als een lastige opgaven en het leek te veel om te begrijpen. Ik ben tegen verscheidenen dingen aangelopen tijdens het gebruik hiervan. Het is wel gelukt om het meeste van wat ik wilde gebruiken in mijn web app te realiseren. Hieronder vind je het proces: 
+
+* Wat te installeren om routing te laten werken
+
+Het installeren van de React app ging zeer voorspoedig zonder enige set backs. Ik heb hiervoor deze stappen genomen waarbij ik gebruik heb gemaakt van deze [Tutorial](https://www.youtube.com/watch?v=zT62eVxShsY&list=PLwscDIRkIGjmu4R6GgAe-XHtFwS7q5xEH&index=37&t=0s):
+
+In de juiste directory; frontend-applications:
+```
+npx create-react-app
+```
+
+
+
+
+
+
+
+
