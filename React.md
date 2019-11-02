@@ -104,15 +104,18 @@ Rendering en logic liggen dichtbij elkaar in React. Elements zijn de kleinste bo
 
 ### Voordelen React:
 
-Virtual DOM maakt de UX een stuk makkelijker, hierdoor kunnen developers er sneller in werken.
-In react kan je werken met components, wat dus ervoor zorgt dat veranderingen op de child, geen invloed hebben op de parent.
-Nadelen React:
+* Virtual DOM maakt de UX een stuk makkelijker, hierdoor kunnen developers er sneller in werken.
+* In react kan je werken met components, wat dus ervoor zorgt dat veranderingen op de child, geen invloed hebben op de parent.
 
-Veel boilerplate code nodig om een project op te zetten.
-React leunt op JSX, hiervoor is wat meer kennis voor nodig dan Vue bijvoorbeeld.
-Voordelen Vue:
+### Nadelen React:
 
-De boilerplate van vue is maar 18kb, erg klein dus.
-Nadelen Vue:
+* Veel boilerplate code nodig om een project op te zetten.
+* React leunt op JSX, hiervoor is wat meer kennis voor nodig dan Vue bijvoorbeeld.
 
-Is over het algemeen wat makkelijker te leren dan React.
+### Voordelen Vue:
+
+* De boilerplate van vue is maar 18kb, erg klein dus.
+
+###Nadelen Vue:
+
+* Is over het algemeen wat makkelijker te leren dan React.
