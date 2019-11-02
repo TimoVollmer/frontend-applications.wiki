@@ -116,6 +116,10 @@ Rendering en logic liggen dichtbij elkaar in React. Elements zijn de kleinste bo
 
 * De boilerplate van vue is maar 18kb, erg klein dus.
 
-###Nadelen Vue:
+### Nadelen Vue:
 
 * Is over het algemeen wat makkelijker te leren dan React.
+
+## Wie zit er achter react
+
+
