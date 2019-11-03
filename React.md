@@ -18,7 +18,7 @@
   - [Groepsonderzoek](#Groepsonderzoek) 
   - [Wie zit er achter React](#Wie-zit-er-achter-React)
   - [Hoe React echt werkt](#Hoe-React-echt-werkt)
-- [Working with React] (#Working-with-React) 
+- [Working with React](#Working-with-React) 
 
 # Keuze framework
 Een belangrijk vereiste en methode voor het project van onze web app was het gebruik van een framework. Dit om het process te versnellen en om te leren het gebruik van frameworks te kunnen toepassen. Tijdens de opgave van onze keuze had ik nog geen goed besef van frameworks laat staan welke fijn is om mee te werken. Ik hoorde er twee langskomen vanuit de rest van de groep: React & Vue. Mijn keuze viel op React omdat Vue al vol zat.
@@ -158,13 +158,27 @@ Werken met React begon voor mij als een lastige opgaven en het leek te veel om t
 
 * Wat te installeren om routing te laten werken
 
-Het installeren van de React app ging zeer voorspoedig zonder enige set backs. Ik heb hiervoor deze stappen genomen waarbij ik gebruik heb gemaakt van deze [Tutorial](https://www.youtube.com/watch?v=zT62eVxShsY&list=PLwscDIRkIGjmu4R6GgAe-XHtFwS7q5xEH&index=37&t=0s):
+Het installeren van de React app ging zeer voorspoedig. Ik heb hiervoor deze stappen genomen waarbij ik gebruik heb gemaakt van deze [Tutorial](https://www.youtube.com/watch?v=zT62eVxShsY&list=PLwscDIRkIGjmu4R6GgAe-XHtFwS7q5xEH&index=37&t=0s):
 
 In de juiste directory; frontend-applications:
 ```
+npm install
+```
+Gevolgd door:
+```
 npx create-react-app
 ```
+Omdat ik de tutorial volgde en een formulier wilde maken heb ik ook een library installed voor die bepaalde vormgeving implementeert (mistake numbero uno)
+```
+npm i material-ui
+```
+Hierna starte ik de app
+```
+npm start
+```
+Ik heb de tutorial nog een tijdje gevolgd om React te leren kennen. 
 
+Al snel kwam ik erachter dat dit formulier niet bruikbaar was voor mijn applicatie. De looks and feel waren vrij goed het probleem met de gebruikte material-ui library is dat deze nauwelijks aan te passen is. 
 
 
 
