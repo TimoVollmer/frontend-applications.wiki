@@ -452,6 +452,19 @@ export default class Form extends React.Component {
        </form>
       </div>
 ```
-Hij had deze code gevonden via de volgende [Link](https://stackoverflow.com/questions/29244731/react-router-how-to-manually-invoke-link). Dit werking hiervan werd mij later duidelijk.
+Hij had deze code gevonden via de volgende [Link](https://stackoverflow.com/questions/29244731/react-router-how-to-manually-invoke-link). De werking hiervan werd mij later duidelijk.
 
+### Styling
+Een onderwerp waarvan ik dacht dat het mij makkelijker zou afgaan dan de rest. Dit bleek niet het geval; React heeft zijn eigen manieren om de styling te verwerken. Zo kun je bijvoorbeeld niet zomaar een lokale image inladen maar moet je daarvoor de volgende code toepassen: 
+
+```javascript
+ <img src={require('./Components/Images/07.jpg')}/>
+```
+
+Als je een background wilt laten veranderen op het in laden van een nieuwe component gaat dit alsvolgt:
+```javascript
+ render() {
+      document.body.style.backgroundColor = "black";
+```
+Na veel proberen en falen met als voorbeeld voor elke component een eigen style sheet inladen. Heb ik er voor gekozen om 2 style sheets te hebben waarbij ik div's met classNames/id's aanroep als ik iets specifiek wil veranderen.
 
