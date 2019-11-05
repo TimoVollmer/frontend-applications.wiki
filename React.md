@@ -26,6 +26,7 @@
     - [Dynamic content](#Dynamic-content)
     - [Routing](#Routing)
     - [Styling](#Styling)
+- [Mijn ervaring met React[(#Mijn-ervaring-met-React)
 
 # Keuze framework
 Een belangrijk vereiste en methode voor het project van onze web app was het gebruik van een framework. Dit om het process te versnellen en om te leren het gebruik van frameworks te kunnen toepassen. Tijdens de opgave van onze keuze had ik nog geen goed besef van frameworks laat staan welke fijn is om mee te werken. Ik hoorde er twee langskomen vanuit de rest van de groep: React & Vue. Mijn keuze viel op React omdat Vue al vol zat.
@@ -468,3 +469,4 @@ Als je een background wilt laten veranderen op het in laden van een nieuwe compo
 ```
 Na veel proberen en falen met als voorbeeld voor elke component een eigen style sheet inladen. Heb ik er voor gekozen om 2 style sheets te hebben waarbij ik div's met classNames/id's aanroep als ik iets specifiek wil veranderen.
 
+## Mijn ervaring met React
