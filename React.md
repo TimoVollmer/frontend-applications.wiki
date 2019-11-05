@@ -158,6 +158,7 @@ Werken met React begon voor mij als een lastige opgaven en het leek te veel om t
 
 * Wat te installeren om routing te laten werken
 
+### Installeren React
 Het installeren van de React app ging zeer voorspoedig. Ik heb hiervoor deze stappen genomen waarbij ik gebruik heb gemaakt van deze [Tutorial](https://www.youtube.com/watch?v=zT62eVxShsY&list=PLwscDIRkIGjmu4R6GgAe-XHtFwS7q5xEH&index=37&t=0s):
 
 In de juiste directory; frontend-applications:
@@ -168,7 +169,7 @@ Gevolgd door:
 ```
 npx create-react-app
 ```
-Omdat ik de tutorial volgde en een formulier wilde maken heb ik ook een library installed voor die bepaalde vormgeving implementeert (mistake numbero uno)
+Omdat ik de tutorial volgde en een formulier wilde maken heb ik ook een library installed, die bepaalde vormgeving en functies implementeert (mistake numbero uno)
 ```
 npm i material-ui
 ```
@@ -178,8 +179,34 @@ npm start
 ```
 Ik heb de tutorial nog een tijdje gevolgd om React te leren kennen. 
 
-Al snel kwam ik erachter dat dit formulier niet bruikbaar was voor mijn applicatie. De looks and feel waren vrij goed het probleem met de gebruikte material-ui library is dat deze nauwelijks aan te passen is. 
+Al snel kwam ik erachter dat dit formulier niet bruikbaar was voor mijn applicatie. De looks and feel waren vrij goed, het probleem met de gebruikte material-ui library is dat deze nauwelijks aan te passen is. 
 
+### Making of
+Omdat ik nog verder wilde gaan met de basics van React te leren maar ook progressie wilde maken in het ontwerpen van mijn web app, ben ik opzoek gegaan naar een 'clean' way om een formulier te maken. Dat wil zeggen een formulier zonder enig gebruik van een library of looks. Daarbij kwam ik na enig zoeken op de volgende [Tutorial ](https://www.youtube.com/watch?v=qH4pJISKeoI&list=PLwscDIRkIGjmu4R6GgAe-XHtFwS7q5xEH&index=37).
+
+Voordat ik hieraan begon heb ik een plugin geïnstalleerd in Visual Studio Code die het coderen van React vereenvoudigt: [ES7 React/Redux/GraphQL/React-Native snippets](https://marketplace.visualstudio.com/items?itemName=dsznajder.es7-react-js-snippets)
+
+Stel we maken een component aan met de naam Header.js, dan kun je het volgende invoeren:
+```
+rce
+```
+Press Enter, en je krijgt:
+```
+import React, { Component } from 'react'
+
+export class Header extends Component {
+    render() {
+        return (
+            <div>
+                
+            </div>
+        )
+    }
+}
+
+export default Header
+```
+Zie dat Header al wordt ingevuld op de juiste plaatsen. 
 
 
 
