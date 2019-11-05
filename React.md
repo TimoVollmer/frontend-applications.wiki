@@ -10,7 +10,7 @@
 * Uses of link first than rerouted via onlclick function
 * Installing and importing components
 * Styling in React (background change) werkt nu zo weten hoe het juist moet
-* ES7/React extension with short cut for components
+
 
 ## Inhoud
 - [Keuze framework](#Keuze-framework)
@@ -25,6 +25,7 @@
     - [Formulier](#Formulier)
     - [Dynamic content](#Dynamic-content)
     - [Routing](#Routing)
+    - [Styling](#Styling)
 
 # Keuze framework
 Een belangrijk vereiste en methode voor het project van onze web app was het gebruik van een framework. Dit om het process te versnellen en om te leren het gebruik van frameworks te kunnen toepassen. Tijdens de opgave van onze keuze had ik nog geen goed besef van frameworks laat staan welke fijn is om mee te werken. Ik hoorde er twee langskomen vanuit de rest van de groep: React & Vue. Mijn keuze viel op React omdat Vue al vol zat.
@@ -189,7 +190,7 @@ Al snel kwam ik erachter dat dit formulier niet bruikbaar was voor mijn applicat
 
 ### Making of
 
-#### Components
+### Components
 Voordat ik verder ging heb ik een plugin geïnstalleerd in Visual Studio Code die het coderen van React vereenvoudigt: [ES7 React/Redux/GraphQL/React-Native snippets](https://marketplace.visualstudio.com/items?itemName=dsznajder.es7-react-js-snippets)
 
 Stel we maken een component aan met de naam Header.js, dan kun je het volgende invoeren:
@@ -226,7 +227,7 @@ return (
       </div>
 ```
 
-#### Formulier 
+### Formulier 
 Ik wilde verder gaan met de basics van React te leren maar tegelijk tijd ook progressie maken in het ontwerpen van  de web app. Hiervoor ben ik opzoek gegaan naar een 'clean' way om een formulier te maken. Dat wil zeggen een formulier zonder enig gebruik van een library of looks. Daarbij kwam ik na enig zoeken op de volgende [Tutorial ](https://www.youtube.com/watch?v=qH4pJISKeoI&list=PLwscDIRkIGjmu4R6GgAe-XHtFwS7q5xEH&index=37).
 Wat ik hieruit heb geleerd is dit:
 ```
@@ -249,7 +250,7 @@ export default class Form extends React.Component {
 ```
 Dit process kun je per invoer veld herhalen.
 
-De values worden nu wel aangepast en in de console log kun je dit zien echter worden ze niet meegegeven aan het volgende component. Door een functie te schrijven op submit wordt deze wel mee gegeven:
+De values worden nu wel aangepast en in de console.log kun je dit zien. Echter worden ze niet meegegeven aan het volgende component. Door een functie te schrijven, op submit, wordt deze wel mee gegeven:
 
 ```
 <li>
@@ -280,9 +281,9 @@ En bij het aanroepen van het component komt het volgende:
 ```
 Form verwerk={this.verwerk}
 ```
-Hoe dit nu echt wordt doorgegeven vind ik lastig om geheel te begrijpen. Ik heb bij dit hulp gekregen van de tutorial en Dorus.
+Hoe dit nu echt wordt doorgegeven vind ik lastig om geheel te begrijpen. Ik heb bij dit onderdeel hulp gekregen van de tutorial en Dorus.
 
-#### Dynamic content
+### Dynamic content
 Als eerst ging ik kijken of mijn endpoint wel juist werkte en of ik een JSON string uit de data base kon ophalen en weergeven in de pagina. Ik vond een code van iemand via slack wat er zo uitzag:  
 ```
 const el = document.querySelector('p')
@@ -329,7 +330,7 @@ Alles werkte, nu ging ik mijn SPARQL query zo aan passen dat ik de juiste object
       
     } LIMIT 50  
 ```
-Om telkens uit de gevonden objecten één random eruit te halen en dan weergeven op de pagina met titel, image en date created gebruikte ik het volgende:
+Om uit de gevonden objecten één random eruit te halen en dan weergeven op de pagina met titel, image en date created; gebruikte ik het volgende:
 ```
 const runQuery = (url, query) => {
         // Call the url with the query attached, output data
@@ -361,7 +362,7 @@ class Object extends Component {
       date: ""
     };
 ```
-Om dit vervolgens weergegeven op de pagina via:
+Om dit vervolgens weer te geven op de pagina via:
 ```
 return (
       <div className="App">
@@ -387,3 +388,30 @@ En ingevoegd via een:
 ```
 <p>{this.state.description}</p>
 ```
+Dit werkte allemaal goed en ik ondervond hier geen problemen in. Het enige wat er later bij kwam is dat er in de description soms stukken HTML code zitten zoals ```<BR>```
+
+### Routing
+In eerste instantie heb ik gewoon gebruik gemaakt van het aanroepen van componenten in mijn App.js. Wat ik wilde is dat je van Form.js werd doorverwezen naar Object.js (waar het object wordt laten zien). Je kan hiervoor gebruik maken van display:none;. In mijn app wilde ik ook waardes meegeven van het ene component naar het andere en het oplossen op de meer 'elegantere' manier. Ik heb er dus voor gekozen dit op te lossen met routing. Hoe dit te doen vond ik [hier](https://www.npmjs.com/package/react-router):
+
+Installeren van routing
+```
+$ npm install --save react-router
+```
+Het importeren van deze functionaliteit deed ik met
+```
+import { Route, BrowserRouter as Router } from "react-router-dom";
+```
+Nu de componenten toevoegen
+```
+return (
+      <div className="App">
+          <Router>
+                <Route exact path="/" component={()=> <Form verwerk={this.verwerk} />} /> 
+                <Route path="/Object" component={ Object } />
+          </Router>
+      </div>
+```
+Form heeft is anders geschreven; heeft ```exact path="/"``` omdat dit de start pagina is. Ook heeft deze ```verwerk={this.verwerk}``` om de waardes door te geven die worden ingevuld in Form.js. 
+
+#### Routing via submit button
+
