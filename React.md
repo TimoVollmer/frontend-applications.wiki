@@ -19,6 +19,12 @@
   - [Wie zit er achter React](#Wie-zit-er-achter-React)
   - [Hoe React echt werkt](#Hoe-React-echt-werkt)
 - [Working with React](#Working-with-React) 
+  - [Installeren React](#Installeren-React)
+  - [Making of](#Making-of)
+    - [Formulier](#Formulier)
+    - [components](#Components)
+    - [SPARQL/ live change] (#SPARQL/ live change)
+    - [Routing](#Routing)
 
 # Keuze framework
 Een belangrijk vereiste en methode voor het project van onze web app was het gebruik van een framework. Dit om het process te versnellen en om te leren het gebruik van frameworks te kunnen toepassen. Tijdens de opgave van onze keuze had ik nog geen goed besef van frameworks laat staan welke fijn is om mee te werken. Ik hoorde er twee langskomen vanuit de rest van de groep: React & Vue. Mijn keuze viel op React omdat Vue al vol zat.
@@ -182,9 +188,7 @@ Ik heb de tutorial nog een tijdje gevolgd om React te leren kennen.
 Al snel kwam ik erachter dat dit formulier niet bruikbaar was voor mijn applicatie. De looks and feel waren vrij goed, het probleem met de gebruikte material-ui library is dat deze nauwelijks aan te passen is. 
 
 ### Making of
-Omdat ik nog verder wilde gaan met de basics van React te leren maar ook progressie wilde maken in het ontwerpen van mijn web app, ben ik opzoek gegaan naar een 'clean' way om een formulier te maken. Dat wil zeggen een formulier zonder enig gebruik van een library of looks. Daarbij kwam ik na enig zoeken op de volgende [Tutorial ](https://www.youtube.com/watch?v=qH4pJISKeoI&list=PLwscDIRkIGjmu4R6GgAe-XHtFwS7q5xEH&index=37).
-
-Voordat ik hieraan begon heb ik een plugin geïnstalleerd in Visual Studio Code die het coderen van React vereenvoudigt: [ES7 React/Redux/GraphQL/React-Native snippets](https://marketplace.visualstudio.com/items?itemName=dsznajder.es7-react-js-snippets)
+Voordat ik verder ging heb ik een plugin geïnstalleerd in Visual Studio Code die het coderen van React vereenvoudigt: [ES7 React/Redux/GraphQL/React-Native snippets](https://marketplace.visualstudio.com/items?itemName=dsznajder.es7-react-js-snippets)
 
 Stel we maken een component aan met de naam Header.js, dan kun je het volgende invoeren:
 ```
@@ -208,8 +212,26 @@ export default Header
 ```
 Zie dat Header al wordt ingevuld op de juiste plaatsen. 
 
-
-
-
-
+#### Formulier 
+Ik wilde verder gaan met de basics van React te leren maar tegelijk tijd ook progressie maken in het ontwerpen van  de web app. Hiervoor ben ik opzoek gegaan naar een 'clean' way om een formulier te maken. Dat wil zeggen een formulier zonder enig gebruik van een library of looks. Daarbij kwam ik na enig zoeken op de volgende [Tutorial ](https://www.youtube.com/watch?v=qH4pJISKeoI&list=PLwscDIRkIGjmu4R6GgAe-XHtFwS7q5xEH&index=37).
+Wat ik hieruit heb overgenomen is dit:
+```
+<li>
+    <input
+     type="text"
+     min="2" 
+     max="50"
+     name="firstName"
+     placeholder="First name"
+     value={this.state.firstName} ///Plaatst de ingevoerde waarde in de state firstName
+</li>
+```
+Deze state ziet er dan als volgt uit:
+```
+export default class Form extends React.Component {
+  state = {
+    firstName: "",
+  };
+```
+Dit process kun je per invoer veld herhalen.
 
