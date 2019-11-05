@@ -21,9 +21,9 @@
 - [Working with React](#Working-with-React) 
   - [Installeren React](#Installeren-React)
   - [Making of](#Making-of)
+    - [Components](#Components)
     - [Formulier](#Formulier)
-    - [components](#Components)
-    - [SPARQL/ live change] (#SPARQL/ live change)
+    - [Dynamic content](#Dynamic-content)
     - [Routing](#Routing)
 
 # Keuze framework
@@ -188,6 +188,8 @@ Ik heb de tutorial nog een tijdje gevolgd om React te leren kennen.
 Al snel kwam ik erachter dat dit formulier niet bruikbaar was voor mijn applicatie. De looks and feel waren vrij goed, het probleem met de gebruikte material-ui library is dat deze nauwelijks aan te passen is. 
 
 ### Making of
+
+#### Components
 Voordat ik verder ging heb ik een plugin geïnstalleerd in Visual Studio Code die het coderen van React vereenvoudigt: [ES7 React/Redux/GraphQL/React-Native snippets](https://marketplace.visualstudio.com/items?itemName=dsznajder.es7-react-js-snippets)
 
 Stel we maken een component aan met de naam Header.js, dan kun je het volgende invoeren:
@@ -212,9 +214,21 @@ export default Header
 ```
 Zie dat Header al wordt ingevuld op de juiste plaatsen. 
 
+Om dit component vervolgens te gebruiken in App.js moet je het component eerst importeren:
+```
+import Header from './Components/Header';
+```
+Om het te gebruiken in de App.js:
+```
+return (
+      <div className="App">
+          <Header></Header>
+      </div>
+```
+
 #### Formulier 
 Ik wilde verder gaan met de basics van React te leren maar tegelijk tijd ook progressie maken in het ontwerpen van  de web app. Hiervoor ben ik opzoek gegaan naar een 'clean' way om een formulier te maken. Dat wil zeggen een formulier zonder enig gebruik van een library of looks. Daarbij kwam ik na enig zoeken op de volgende [Tutorial ](https://www.youtube.com/watch?v=qH4pJISKeoI&list=PLwscDIRkIGjmu4R6GgAe-XHtFwS7q5xEH&index=37).
-Wat ik hieruit heb overgenomen is dit:
+Wat ik hieruit heb geleerd is dit:
 ```
 <li>
     <input
@@ -235,3 +249,75 @@ export default class Form extends React.Component {
 ```
 Dit process kun je per invoer veld herhalen.
 
+De values worden nu wel aangepast en in de console log kun je dit zien echter worden ze niet meegegeven aan het volgende component. Door een functie te schrijven op submit wordt deze wel mee gegeven:
+
+```
+<li>
+    <input
+     type="text"
+     min="2" 
+     max="50"
+     name="firstName"
+     placeholder="First name"
+     value={this.state.firstName} ///Plaatst de ingevoerde waarde in de state firstName
+     onChange={e => this.setState({ firstName: e.target.value})}/>// geeft de waarde mee via de submit functie
+</li>
+ 
+```
+De submit functie ziet er dan zo uit:
+```
+onSubmit = (e) => {
+    this.props.verwerk(this.state); // Plaatst de waarde van this.state in verwerk; een functie die in App.js te vinden is
+  }
+```
+De functie uit App.js:
+```
+verwerk = (data)=>{
+      console.log(data)
+  }
+```
+En bij het aanroepen van het component komt het volgende:
+```
+Form verwerk={this.verwerk}
+```
+Hoe dit nu echt wordt doorgegeven vind ik lastig om geheel te begrijpen. Ik heb bij dit hulp gekregen van de tutorial en Dorus.
+
+#### Dynamic content
+Als eerst ging ik kijken of mijn endpoint wel juist werkte en of ik een JSON string uit de data base kon ophalen en weergeven in de pagina. Ik vond een code van iemand via slack wat er zo uitzag:  
+```
+const el = document.querySelector('p')
+const url ="https://api.data.netwerkdigitaalerfgoed.nl/datasets/ivo/NMVW/services/NMVW-31/sparql"
+//Note that the query is wrapped in es6 template strings to allow for easy copy pasting
+const query = `
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX dc: <http://purl.org/dc/elements/1.1/>
+PREFIX dct: <http://purl.org/dc/terms/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX edm: <http://www.europeana.eu/schemas/edm/>
+PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+
+SELECT ?datum ?imgUrl ?titel WHERE {
+ ?cho dct:created ?datum.
+ ?cho dc:title ?titel.
+ ?cho edm:isShownBy ?imgUrl .
+  
+} LIMIT 10
+`
+runQuery(url, query)
+
+function runQuery(url, query){
+  //Test if the endpoint is up and print result to page 
+  // (you can improve this script by making the next part of this function wait for a succesful result)
+  fetch(url)
+    .then(res => el.innerText = "Status of API: " + res.status)
+	// Call the url with the query attached, output data
+	fetch(url+"?query="+ encodeURIComponent(query) +"&format=json")
+	.then(res => res.json())
+	.then(json => {
+	console.log(json)
+	console.table(json.results.bindings);
+	el.textContent = JSON.stringify(json.results)
+	})
+}
+```
+Alles werkte, nu ging ik mijn SPARQL querry zo aan passen dat ik de juiste objecten zou kunnen vinden:
