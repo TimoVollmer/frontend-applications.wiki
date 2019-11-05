@@ -320,4 +320,70 @@ function runQuery(url, query){
 	})
 }
 ```
-Alles werkte, nu ging ik mijn SPARQL querry zo aan passen dat ik de juiste objecten zou kunnen vinden:
+Alles werkte, nu ging ik mijn SPARQL query zo aan passen dat ik de juiste objecten zou kunnen vinden:
+```
+ SELECT ?datum ?imgUrl ?titel ?tekst WHERE {
+     ?cho dct:created ?datum.
+     ?cho dc:title ?titel.
+     ?cho edm:isShownBy ?imgUrl .
+      
+    } LIMIT 50  
+```
+Om telkens uit de gevonden objecten één random eruit te halen en dan weergeven op de pagina met titel, image en date created gebruikte ik het volgende:
+```
+const runQuery = (url, query) => {
+        // Call the url with the query attached, output data
+        fetch(url + "?query=" + encodeURIComponent(query) + "&format=json")
+          .then(res => res.json())
+          .then(json => {
+            let results = json.results.bindings;
+            let itemArray = [];
+            for(let i = 0; i < 10; i++){
+              var item = results[Math.floor(Math.random() * results.length)];
+              itemArray.push(item);
+            }
+            
+            //Zet een state neer; haalt de waarde op uit de array van de betreffende labels
+            this.setState({
+                img: item.imgUrl.value,
+                title: item.titel.value,
+                date: item.datum.value,
+            });
+```
+De state:
+```
+// Stopt de values van de array in het betreffende 'variabele'.
+class Object extends Component {
+    state = {
+      stage: 0,
+      img: "",
+      title: "",
+      date: ""
+    };
+```
+Om dit vervolgens weergegeven op de pagina via:
+```
+return (
+      <div className="App">
+            <h1>{this.state.title}</h1>
+            <p>{this.state.date}</p>
+            <img src={this.state.img}></img>
+      </div>         
+```
+Later heb ik nog description toegevoegd:
+```
+SPARQL: ?cho dc:description ?tekst.
+```
+```
+this.setState({ description: item.tekst.value
+```
+```
+class Object extends Component {
+    state = {
+      description: "",
+    };
+```
+En ingevoegd via een:
+```
+<p>{this.state.description}</p>
+```
