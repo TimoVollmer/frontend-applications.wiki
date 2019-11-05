@@ -194,11 +194,11 @@ Al snel kwam ik erachter dat dit formulier niet bruikbaar was voor mijn applicat
 Voordat ik verder ging heb ik een plugin geïnstalleerd in Visual Studio Code die het coderen van React vereenvoudigt: [ES7 React/Redux/GraphQL/React-Native snippets](https://marketplace.visualstudio.com/items?itemName=dsznajder.es7-react-js-snippets)
 
 Stel we maken een component aan met de naam Header.js, dan kun je het volgende invoeren:
-```
+```javascript
 rce
 ```
 Press Enter, en je krijgt:
-```
+```javascript
 import React, { Component } from 'react'
 
 export class Header extends Component {
@@ -216,11 +216,11 @@ export default Header
 Zie dat Header al wordt ingevuld op de juiste plaatsen. 
 
 Om dit component vervolgens te gebruiken in App.js moet je het component eerst importeren:
-```
+```javascript
 import Header from './Components/Header';
 ```
 Om het te gebruiken in de App.js:
-```
+```javascript
 return (
       <div className="App">
           <Header></Header>
@@ -230,7 +230,7 @@ return (
 ### Formulier 
 Ik wilde verder gaan met de basics van React te leren maar tegelijk tijd ook progressie maken in het ontwerpen van  de web app. Hiervoor ben ik opzoek gegaan naar een 'clean' way om een formulier te maken. Dat wil zeggen een formulier zonder enig gebruik van een library of looks. Daarbij kwam ik na enig zoeken op de volgende [Tutorial ](https://www.youtube.com/watch?v=qH4pJISKeoI&list=PLwscDIRkIGjmu4R6GgAe-XHtFwS7q5xEH&index=37).
 Wat ik hieruit heb geleerd is dit:
-```
+```javascript
 <li>
     <input
      type="text"
@@ -242,7 +242,7 @@ Wat ik hieruit heb geleerd is dit:
 </li>
 ```
 Deze state ziet er dan als volgt uit:
-```
+```javascript
 export default class Form extends React.Component {
   state = {
     firstName: "",
@@ -252,7 +252,7 @@ Dit process kun je per invoer veld herhalen.
 
 De values worden nu wel aangepast en in de console.log kun je dit zien. Echter worden ze niet meegegeven aan het volgende component. Door een functie te schrijven, op submit, wordt deze wel mee gegeven:
 
-```
+```javascript
 <li>
     <input
      type="text"
@@ -266,26 +266,26 @@ De values worden nu wel aangepast en in de console.log kun je dit zien. Echter w
  
 ```
 De submit functie ziet er dan zo uit:
-```
+```javascript
 onSubmit = (e) => {
     this.props.verwerk(this.state); // Plaatst de waarde van this.state in verwerk; een functie die in App.js te vinden is
   }
 ```
 De functie uit App.js:
-```
+```javascript
 verwerk = (data)=>{
       console.log(data)
   }
 ```
 En bij het aanroepen van het component komt het volgende:
-```
+```javascript
 Form verwerk={this.verwerk}
 ```
 Hoe dit nu echt wordt doorgegeven vind ik lastig om geheel te begrijpen. Ik heb bij dit onderdeel hulp gekregen van de tutorial en Dorus.
 
 ### Dynamic content
 Als eerst ging ik kijken of mijn endpoint wel juist werkte en of ik een JSON string uit de data base kon ophalen en weergeven in de pagina. Ik vond een code van iemand via slack wat er zo uitzag:  
-```
+```javascript
 const el = document.querySelector('p')
 const url ="https://api.data.netwerkdigitaalerfgoed.nl/datasets/ivo/NMVW/services/NMVW-31/sparql"
 //Note that the query is wrapped in es6 template strings to allow for easy copy pasting
@@ -322,7 +322,7 @@ function runQuery(url, query){
 }
 ```
 Alles werkte, nu ging ik mijn SPARQL query zo aan passen dat ik de juiste objecten zou kunnen vinden:
-```
+```javascript
  SELECT ?datum ?imgUrl ?titel ?tekst WHERE {
      ?cho dct:created ?datum.
      ?cho dc:title ?titel.
@@ -331,7 +331,7 @@ Alles werkte, nu ging ik mijn SPARQL query zo aan passen dat ik de juiste object
     } LIMIT 50  
 ```
 Om uit de gevonden objecten één random eruit te halen en dan weergeven op de pagina met titel, image en date created; gebruikte ik het volgende:
-```
+```javascript
 const runQuery = (url, query) => {
         // Call the url with the query attached, output data
         fetch(url + "?query=" + encodeURIComponent(query) + "&format=json")
@@ -352,7 +352,7 @@ const runQuery = (url, query) => {
             });
 ```
 De state:
-```
+```javascript
 // Stopt de values van de array in het betreffende 'variabele'.
 class Object extends Component {
     state = {
@@ -363,7 +363,7 @@ class Object extends Component {
     };
 ```
 Om dit vervolgens weer te geven op de pagina via:
-```
+```javascript
 return (
       <div className="App">
             <h1>{this.state.title}</h1>
@@ -375,17 +375,17 @@ Later heb ik nog description toegevoegd:
 ```
 SPARQL: ?cho dc:description ?tekst.
 ```
-```
+```javascript
 this.setState({ description: item.tekst.value
 ```
-```
+```javascript
 class Object extends Component {
     state = {
       description: "",
     };
 ```
 En ingevoegd via een:
-```
+```javascript
 <p>{this.state.description}</p>
 ```
 Dit werkte allemaal goed en ik ondervond hier geen problemen in. Het enige wat er later bij kwam is dat er in de description soms stukken HTML code zitten zoals ```<BR>```
@@ -394,15 +394,15 @@ Dit werkte allemaal goed en ik ondervond hier geen problemen in. Het enige wat e
 In eerste instantie heb ik gewoon gebruik gemaakt van het aanroepen van componenten in mijn App.js. Wat ik wilde is dat je van Form.js werd doorverwezen naar Object.js (waar het object wordt laten zien). Je kan hiervoor gebruik maken van display:none;. In mijn app wilde ik ook waardes meegeven van het ene component naar het andere en het oplossen op de meer 'elegantere' manier. Ik heb er dus voor gekozen dit op te lossen met routing. Hoe dit te doen vond ik [hier](https://www.npmjs.com/package/react-router):
 
 Installeren van routing
-```
+```npm
 $ npm install --save react-router
 ```
 Het importeren van deze functionaliteit deed ik met
-```
+```javascript
 import { Route, BrowserRouter as Router } from "react-router-dom";
 ```
 Nu de componenten toevoegen
-```
+```javascript
 return (
       <div className="App">
           <Router>
@@ -414,4 +414,44 @@ return (
 Form heeft is anders geschreven; heeft ```exact path="/"``` omdat dit de start pagina is. Ook heeft deze ```verwerk={this.verwerk}``` om de waardes door te geven die worden ingevuld in Form.js. 
 
 #### Routing via submit button
+Het lukte telkens niet om de route via de onclick te fixen; dit bleek niet te lukken omdat er al een functie in de weg zat bij deze button. 
+
+Door een Link tag te plaatsen om de button heen met hierin ```to="/Object"``` lukte het wel. 
+
+Echter bleek dit niet de juiste methode te zijn. Dorus die er was om mensen voor React te helpen kwam met een voor mij ingewikkelde echter juiste code waarbij zowel de ingevoerde data wordt mee genomen als de Routing gebeurt op de ene Onclick button: 
+
+```javascript
+export default class Form extends React.Component {
+  state = {
+    firstName: "",
+    lastName: "",
+    redirect:false
+  };
+
+   // Veranderd de state van redirect van in eerste instantie false naar true; waardoor de Route werkt
+  onSubmit = (e) => {
+    this.setState({redirect:true})
+    this.props.verwerk(this.state); // Plaatst de waarde van this.state in verwerk; een functie in App.js te vinden
+  }
+
+  render() {
+    document.body.style.backgroundColor = "white";
+    if(this.state.redirect===true){
+        return <Redirect push to="/Object" />
+    } 
+    else{
+
+    return (
+      <div className="Form">
+       <form>
+        <ul>
+           <li>
+            <button onClick={e => this.onSubmit(e)}>Find my object</button>
+           </li>
+         </ul>
+       </form>
+      </div>
+```
+Hij had deze code gevonden via de volgende [Link](https://stackoverflow.com/questions/29244731/react-router-how-to-manually-invoke-link). Dit werking hiervan werd mij later duidelijk.
+
 
