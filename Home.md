@@ -1,6 +1,6 @@
 # Find my object - React web application
 
-[Mijn ervaring met React](https://github.com/TimoVollmer/frontend-applications/wiki/Mijn-ervaring-met-React)
+[React](https://github.com/TimoVollmer/frontend-applications/wiki/React)
 * Een onderzoek naar React
 * Beschrijving van mijn ervaring om er mee te werken
 
