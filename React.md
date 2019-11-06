@@ -238,8 +238,6 @@ Props zijn variabele mee gekregen van 'parent component'. State zijn variabele i
 ## Working with React
 Werken met React begon voor mij als een lastige opgaven en het leek te veel om te begrijpen. Ik ben tegen verscheidenen dingen aangelopen tijdens het gebruik hiervan. Het is wel gelukt om het meeste van wat ik wilde gebruiken in mijn web app te realiseren. Hieronder vind je het proces: 
 
-* Wat te installeren om routing te laten werken
-
 ### Installeren React
 Het installeren van de React app ging zeer voorspoedig. Ik heb hiervoor deze stappen genomen waarbij ik gebruik heb gemaakt van deze [Tutorial](https://www.youtube.com/watch?v=zT62eVxShsY&list=PLwscDIRkIGjmu4R6GgAe-XHtFwS7q5xEH&index=37&t=0s):
 
