@@ -17,7 +17,7 @@
 - [Onderzoek React](#Onderzoek-React)
   - [Groepsonderzoek](#Groepsonderzoek) 
   - [Wie zit er achter React](#Wie-zit-er-achter-React)
-  - [Hoe React echt werkt](#Hoe-React-echt-werkt)
+  - [Hoe React werkt](#Hoe-React-werkt)
 - [Working with React](#Working-with-React) 
   - [Installeren React](#Installeren-React)
   - [Making of](#Making-of)
@@ -26,7 +26,7 @@
     - [Dynamic content](#Dynamic-content)
     - [Routing](#Routing)
     - [Styling](#Styling)
-- [Mijn ervaring met React[(#Mijn-ervaring-met-React)
+- [Mijn ervaring met React](#Mijn-ervaring-met-React)
 
 # Keuze framework
 Een belangrijk vereiste en methode voor het project van onze web app was het gebruik van een framework. Dit om het process te versnellen en om te leren het gebruik van frameworks te kunnen toepassen. Tijdens de opgave van onze keuze had ik nog geen goed besef van frameworks laat staan welke fijn is om mee te werken. Ik hoorde er twee langskomen vanuit de rest van de groep: React & Vue. Mijn keuze viel op React omdat Vue al vol zat.
@@ -139,27 +139,101 @@ Naar mijn mening kun je het gebruik van een framework zien als het gebruik van h
 
 Als er een framework zou zijn waarbij de motieven van de creators wel goed zijn; een groep developers is die het doet omdat ze het tof vinden en andere willen helpen, zou ik daar uiteraard wel voor kiezen. Als ik hiervoor zou moeten betalen vind ik dat oké, mits ze garanties kunnen geven op het volgende: goede support (documentatie & tutorials), dat ze updates blijven verschaffen, er goed wordt nagedacht over de frontend side.
 
-## Hoe React echt werkt
-Door telkens in gesprek te gaan met mijn group members, uit te tekenen en vragen te stellen aan bijvoorbeeld Sjoerd (Voorhoede) heb ik steeds een beter begrip gekregen van de werking van een framework, en daarmee ook React. 
+## Hoe React werkt
+**React** the game is in de name. Het is als ware regels op zetten van hoe onderdelen komen te werken en eruit zien. De input van deze onderdelen komen uit een centraal punt waardoor alles in sync werkt. Wordt de input (data) aangepast dan reageert het hierop door de componenten aan te passen met de nieuwe data. 
 
-### Uitleg React in eigen woorden
+### Hoe components worden ingeladen en gebruikt 
+Components zijn als het ware bouwstenen. Hieruit bouw je je applicatie op. in tegen stelling tot een echte bouwsteen kun je deze hergebruiken op verschillende plekken. Je kunt zelfs deze components gebruiken in andere components.
+```javascript
+import React, { Component } from 'react'
 
-### Uitleg over bepaalde gebruikte onderdelen van React
-De werking van states: 
-uitleg over states
+class MijnComponent extends React.Component {
+  render() {
+    return (
+      <div>
+        
+      </div>
+    )
+  }
+}
+
+export default MijnComponent
 ```
-code states
+Het inladen ervan gebeurt als volgt:
+```javascript
+import MijnComponent from './Components/MijnComponent';
 ```
-Hoe components worden ingeladen en gebruikt 
-uitleg components
+Nu kun je het component overal in de app aanroepen via:
+```javascript
+<MijnComponent />
 ```
-Components
+### De werking van state & props 
+React maakt gebruik van een virtuele DOM. Dat wil zeggen dat de HTML onderdelen als het waren worden gecreëerd in de browser. Het handige hieraan is dat wanneer je state of props aanpast (data in een component) deze ook in de browsers wordt laten zien met de geüpdate data. Zonder dat je hiervoor de hele pagina hoeft te herladen.
+
+#### Wat is state? 
+De state is uniek aan elk component. In deze state kun je data stoppen maar er ook uithalen.
+Hieronder zie je een voorbeeld van het gebruik van een state:
+```javascript
+import React from 'react';
+  
+class MijnComponent extends React.Component {
+  state = {
+      firstName: "Timo"
+    };
+  }
+  render () {
+    return (
+    <h1> Mijn naam is {this.state.firstName} </h1>
+  );
+  }
+}
+// Uitkomst
+Mijn naam is Timo
 ```
-En Routing
-uitleg over routing
+#### Props
+Met props kun je als het ware een component customizable maken. Bijvoorbeeld als we een component hebben met voor naam en daar onder geboorte jaar:
+```javascript
+class MijnComponent extends React.Component {
+  render () {
+    return (
+      <div>
+      <h1>Timo</h1>
+      <p>1994</p> 
+      </div>
+   );
+  }
+}
 ```
-Werking route code
+Dit component is nu niet aanpasbaar en zal altijd het zelfde laten zien. Als we dit een aanpasbaar component willen maken doen we het volgende:
+```javascript
+class MijnComponent extends React.Component {
+  render () {
+    return (
+      <div>
+      <h1>{this.props.firstName}</h1>
+      <p>{this.props.dateOfBirth}</p> 
+      </div>
+  );
+  }
+}
+// Als we dit component willen gebruiken kun je de waarde mee geven bij het aanroepen van het component
+<MijnComponent firstName="Timo" dateOfBirth="1994" />
+<MijnComponent firstName="Boris" dateOfBirth="1972" />
+<MijnComponent firstName="Peter" dateOfBirth="1989" />
 ```
+Uitkomst:
+
+# Timo
+1994
+
+# Boris
+1972
+
+# Peter
+1989
+
+### Het verschil
+Props zijn variabele mee gekregen van 'parent component'. State zijn variabele in een component.
 
 ## Working with React
 Werken met React begon voor mij als een lastige opgaven en het leek te veel om te begrijpen. Ik ben tegen verscheidenen dingen aangelopen tijdens het gebruik hiervan. Het is wel gelukt om het meeste van wat ik wilde gebruiken in mijn web app te realiseren. Hieronder vind je het proces: 
