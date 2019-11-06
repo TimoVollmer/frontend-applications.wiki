@@ -528,4 +528,7 @@ Als je een background wilt laten veranderen op het in laden van een nieuwe compo
 Na veel proberen en falen met als voorbeeld voor elke component een eigen style sheet inladen. Heb ik er voor gekozen om 2 style sheets te hebben waarbij ik div's met classNames/id's aanroep als ik iets specifiek wil veranderen.
 
 ## Mijn ervaring met React
-Ik vond het begrip van React en frameworks in het begin moeilijk om volledig te begrijpen. Omdat ik al niet een goede understanding had van de basis van Javascript leek dit heel veel stappen verder op de road te zijn. Naarmate het project is dit begrip steeds meer gegroeid met een hier en daar 'aha' moment waar het kwartje viel. Het vereenvoudigt juist het javascript gedeelte. Het werken met components is fijn en dat het niet compiled als er een fout in zit vond ik eerst zeer vervelend. Ik kreeg hierdoor direct een verhoogd stress level. Maar door goed te kijken naar de fout melding kun je het juist heel gemakkelijk oplossen. Ik ben van mening dat zonder het gebruik van React de app binnen twee weken maken veel lastiger was geweest. 
+Ik vond het begrip van React en frameworks in het begin moeilijk om volledig te begrijpen. Omdat ik al niet een goede kennis had van de basis van Javascript leek dit heel veel stappen verder op de road te zijn. Naarmate het project, is dit begrip steeds meer gegroeid, met een hier en daar 'aha' moment waar het kwartje viel. 
+
+De leercurve was voor mij redelijk stijl. Echter zodra je de basis begrippen kent, kun je er al snel veel mee maken. Het vereenvoudigt het javascript gedeelte zodat je geavanceerdere functionaliteiten in kortere tijd kan realiseren. Ik ben van mening dat zonder het gebruik van React de app binnen twee weken maken veel lastiger was geweest. 
+
